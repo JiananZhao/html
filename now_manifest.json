@@ -2,20 +2,20 @@
   "ticker": "NOW",
   "asset_name": "ServiceNow (NOW)",
   "metrics": {
-    "total_injected": 162000.0,
-    "bench_end": 610665.1009947748,
-    "strat_end": 304441.37015974557,
-    "bench_final": 610665.1009947748,
-    "strat_final": 304441.37015974557,
-    "bench_total_ret": 276.9537660461573,
-    "strat_total_ret": 87.92677170354665,
-    "bench_cagr": 16.291235409191877,
-    "strat_cagr": 7.6051199801096665,
+    "total_injected": 163000.0,
+    "bench_end": 606738.6707875483,
+    "strat_end": 302985.3444922541,
+    "bench_final": 606738.6707875483,
+    "strat_final": 302985.3444922541,
+    "bench_total_ret": 272.23231336659404,
+    "strat_total_ret": 85.88057944310066,
+    "bench_cagr": 16.18216788406276,
+    "strat_cagr": 7.496029913453911,
     "bench_dd": -64.03446704103993,
     "strat_dd": -60.570263852126025,
-    "alpha": -8.68611542908221,
-    "trades_count": 216,
+    "alpha": -8.68613797060885,
+    "trades_count": 217,
     "rounds_count": 108
   },
-  "updated_at": "2026-12-01T10:29:23.219557"
+  "updated_at": "2026-12-02T16:40:42.618224"
 }

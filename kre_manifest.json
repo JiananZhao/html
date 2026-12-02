@@ -2,18 +2,18 @@
   "ticker": "KRE",
   "asset_name": "区域性银行与金融板块综合基准",
   "metrics": {
-    "total_invested": 215000.0,
-    "bench_final": 485019.775731683,
-    "strat_final": 571575.2284034669,
-    "bench_return": 8.41771636081964,
-    "strat_return": 10.00912159125396,
-    "alpha": 1.5914052304343205,
+    "total_invested": 216000.0,
+    "bench_final": 482806.8958636374,
+    "strat_final": 568788.8044553964,
+    "bench_return": 8.34844484484491,
+    "strat_return": 9.940194303596847,
+    "alpha": 1.5917494587519379,
     "bench_max_dd": -55.02866111602286,
     "strat_max_dd": -46.98283614609448,
-    "trade_count": 229,
+    "trade_count": 230,
     "trade_rounds": 21,
     "win_rounds": 9,
     "win_rate": 42.857142857142854
   },
-  "updated_at": "2026-12-01T10:29:11.275595"
+  "updated_at": "2026-12-02T16:40:28.831547"
 }
