@@ -3932,4 +3932,5 @@ ord_strat_20261125,FILLED,2026-11-25,,1.0,Standing Order / DCA,GTC,2026-11-27
 ord_strat_20261127,FILLED,2026-11-27,,1.0,Standing Order / DCA,GTC,2026-11-30
 ord_strat_20261130,FILLED,2026-11-30,,1.0,Standing Order / DCA,GTC,2026-12-01
 ord_strat_20261201,FILLED,2026-12-01,,1.0,Standing Order / DCA,GTC,2026-12-02
-ord_strat_20261202,PENDING,2026-12-02,,1.0,Standing Order / DCA,GTC,
+ord_strat_20261202,FILLED,2026-12-02,,1.0,Standing Order / DCA,GTC,2026-12-03
+ord_strat_20261203,PENDING,2026-12-03,,1.0,Standing Order / DCA,GTC,
