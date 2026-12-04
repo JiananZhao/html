@@ -3,7 +3,7 @@
   "asset_name": "iShares 扩展科技软件与云计算 ETF",
   "metrics": {
     "total_invested": 180000.0,
-    "bench_final": 9.754988715411105,
+    "bench_final": 9.745457850719827,
     "strat_final": 4.421672932356571,
     "bench_return": NaN,
     "strat_return": NaN,
@@ -15,5 +15,5 @@
     "win_rounds": 2,
     "win_rate": 33.33333333333333
   },
-  "updated_at": "2026-12-03T21:25:11.795109"
+  "updated_at": "2026-12-04T10:34:18.870498"
 }

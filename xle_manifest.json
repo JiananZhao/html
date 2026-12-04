@@ -3,11 +3,11 @@
   "asset_name": "能源全产业链综合基准",
   "metrics": {
     "total_invested": 216000.0,
-    "bench_final": 569600.8550105352,
-    "strat_final": 689332.1997083607,
-    "bench_return": 9.951432936189613,
-    "strat_return": 11.77371205880754,
-    "alpha": 1.8222791226179265,
+    "bench_final": 569374.3222324576,
+    "strat_final": 689058.0492451993,
+    "bench_return": 9.94760231882436,
+    "strat_return": 11.769942044374396,
+    "alpha": 1.8223397255500355,
     "bench_max_dd": -71.26277311066879,
     "strat_max_dd": -51.79168312014553,
     "trade_count": 284,
@@ -15,5 +15,5 @@
     "win_rounds": 20,
     "win_rate": 40.0
   },
-  "updated_at": "2026-12-03T20:56:10.496584"
+  "updated_at": "2026-12-04T10:35:01.290083"
 }
