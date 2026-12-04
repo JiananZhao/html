@@ -3,11 +3,11 @@
   "asset_name": "VanEck 半导体 ETF",
   "metrics": {
     "total_invested": 216000.0,
-    "bench_final": 3629142.3808030547,
+    "bench_final": 3409616.2483992907,
     "strat_final": 3498449.2188546164,
-    "bench_return": 26.988050075353293,
-    "strat_return": 26.656252589584373,
-    "alpha": -0.3317974857689201,
+    "bench_return": 26.417796359579153,
+    "strat_return": 26.650397337961408,
+    "alpha": 0.2326009783822549,
     "bench_max_dd": -45.30263611076934,
     "strat_max_dd": -34.44143125284529,
     "trade_count": 208,
@@ -15,5 +15,5 @@
     "win_rounds": 3,
     "win_rate": 75.0
   },
-  "updated_at": "2026-12-04T11:00:00.707527"
+  "updated_at": "2026-12-04T22:20:07.464278"
 }

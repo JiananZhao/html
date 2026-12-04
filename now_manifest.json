@@ -3,19 +3,19 @@
   "asset_name": "ServiceNow (NOW)",
   "metrics": {
     "total_injected": 163000.0,
-    "bench_end": 590560.1380300825,
-    "strat_end": 294906.317133511,
-    "bench_final": 590560.1380300825,
-    "strat_final": 294906.317133511,
-    "bench_total_ret": 262.30683314728986,
-    "strat_total_ret": 80.9241209408043,
-    "bench_cagr": 15.846250021899836,
-    "strat_cagr": 7.144995712167179,
+    "bench_end": 569716.8130063857,
+    "strat_end": 284497.8458810168,
+    "bench_final": 569716.8130063857,
+    "strat_final": 284497.8458810168,
+    "bench_total_ret": 249.51951718183173,
+    "strat_total_ret": 74.53855575522503,
+    "bench_cagr": 15.400887941594835,
+    "strat_cagr": 6.677743042201917,
     "bench_dd": -64.03446704103993,
-    "strat_dd": -60.570263852126025,
-    "alpha": -8.701254309732658,
+    "strat_dd": -61.48562171692712,
+    "alpha": -8.723144899392917,
     "trades_count": 217,
     "rounds_count": 108
   },
-  "updated_at": "2026-12-04T11:00:34.620299"
+  "updated_at": "2026-12-04T22:20:32.281013"
 }

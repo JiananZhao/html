@@ -3,11 +3,11 @@
   "asset_name": "房地产与REITs板块综合基准",
   "metrics": {
     "total_invested": 216000.0,
-    "bench_final": 437192.6248351744,
-    "strat_final": 467836.02394394635,
-    "bench_return": 7.36897838150961,
-    "strat_return": 8.03729778319187,
-    "alpha": 0.6683194016822593,
+    "bench_final": 441533.4696571949,
+    "strat_final": 472481.1242194997,
+    "bench_return": 7.464829466474818,
+    "strat_return": 8.1322310743054,
+    "alpha": 0.6674016078305822,
     "bench_max_dd": -42.39817938591478,
     "strat_max_dd": -41.847667973336385,
     "trade_count": 224,
@@ -15,5 +15,5 @@
     "win_rounds": 2,
     "win_rate": 25.0
   },
-  "updated_at": "2026-12-04T11:00:09.814917"
+  "updated_at": "2026-12-04T22:20:13.572537"
 }
